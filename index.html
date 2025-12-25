@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <title>Onde eu quero chegar?</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #0a0f3c, #1e2a78);
+      color: white;
+      height: 100vh;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .nivel-bg {
+      position: absolute;
+      bottom: 10%;
+      left: 50%;
+      transform: translateX(-50%);
+      font-size: 100px;
+      font-weight: bold;
+      color: rgba(255, 255, 255, 0.05);
+      z-index: 0;
+    }
+
+    .container {
+      padding: 40px;
+      z-index: 1;
+      position: relative;
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 36px;
+      margin-bottom: 40px;
+    }
+
+    .goal {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin: 20px 0;
+      font-size: 20px;
+      background: rgba(255, 255, 255, 0.05);
+      padding: 10px 20px;
+      border-radius: 8px;
+    }
+
+    .checkbox {
+      width: 25px;
+      height: 25px;
+      border: 2px solid white;
+[25/12, 15:42] Chat Gpt: border-radius: 4px;
+      cursor: pointer;
+    }
+
+    .checkbox:checked {
+      background-color: white;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Onde eu quero chegar?</h1>
+    <div class="goal">
+      <span>Eu quero poder viver sozinho</span>
+      <input type="checkbox" class="checkbox">
+    </div>
+    <div class="goal">
+      <span>Eu quero tempo de desfrute</span>
+      <input type="checkbox" class="checkbox">
+    </div>
+    <div class="goal">
+      <span>Eu quero começar a minha vida</span>
+      <input type="checkbox" class="checkbox">
+    </div>
+    <div class="goal">
+      <span>Eu quero casar</span>
+      <input type="checkbox" class="checkbox">
+    </div>
+    <div class="goal">
+      <span>Eu quero o básico</span>
+      <input type="checkbox" class="checkbox">
+    </div>
+  </div>
+  <div class="nivel-bg">NÍVEL 1</div>
+</body>
+</html>
